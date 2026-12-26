@@ -521,53 +521,6 @@
   .biz-btn-kakao:hover, .biz-btn-kakao:active { background: #ffdb00; }
   .biz-btn-kakao svg { width: 18px; height: 18px; flex-shrink: 0; }
 
-  /* kakao helper modal */
-  .kakao-modal {
-    position: fixed; inset: 0; z-index: 999;
-    background: rgba(13,27,42,.75);
-    display: none; align-items: center; justify-content: center;
-    padding: 1.2rem; backdrop-filter: blur(6px);
-  }
-  .kakao-modal.open { display: flex; animation: fadeIn .25s ease; }
-  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-  .kakao-modal-inner {
-    background: #fff; max-width: 400px; width: 100%;
-    padding: 2rem 1.8rem; position: relative;
-    border-top: 4px solid var(--kakao);
-  }
-  .kakao-modal-close {
-    position: absolute; top: .8rem; right: .8rem;
-    width: 36px; height: 36px; font-size: 1.4rem;
-    color: var(--muted);
-  }
-  .kakao-modal h3 {
-    font-family: var(--f-serif); font-size: 1.2rem; color: var(--navy);
-    margin-bottom: 1rem; display: flex; align-items: center; gap: .5rem;
-  }
-  .kakao-modal h3 .kico {
-    display: inline-flex; align-items: center; justify-content: center;
-    width: 32px; height: 32px; background: var(--kakao); border-radius: 50%;
-  }
-  .kakao-modal ol { padding-left: 1.3rem; margin: 1rem 0; }
-  .kakao-modal ol li { font-size: .9rem; color: var(--ink); line-height: 1.8; margin-bottom: .4rem; }
-  .kakao-modal .phone-copy {
-    display: flex; gap: .5rem; align-items: center;
-    background: var(--cream); padding: .8rem 1rem; margin: 1rem 0;
-    font-family: var(--f-util); font-size: 1rem; font-weight: 600;
-    color: var(--navy); border-left: 3px solid var(--gold);
-  }
-  .kakao-modal .phone-copy strong { flex: 1; letter-spacing: .02em; }
-  .kakao-modal .copy-btn {
-    font-family: var(--f-util); font-size: .7rem; letter-spacing: .12em;
-    padding: .4rem .7rem; background: var(--navy); color: #fff;
-    text-transform: uppercase; font-weight: 600; min-height: 36px;
-  }
-  .kakao-modal .copy-btn.copied { background: var(--gold); }
-  .kakao-modal .note {
-    font-size: .78rem; color: var(--muted); line-height: 1.7;
-    padding-top: 1rem; border-top: 1px solid rgba(0,0,0,.08); margin-top: 1rem;
-  }
-
   /* ── FOOTER ── */
   footer {
     background: var(--navy); padding: 2rem var(--side);
@@ -705,7 +658,7 @@
   <a href="#education" class="drawer-link">강의 · 교육</a>
   <a href="#contact" class="drawer-link">연락처</a>
   <a href="#contact" class="drawer-cta drawer-link">문의하기 →</a>
-  <button type="button" class="drawer-kakao" onclick="openKakaoModal(); closeDrawer();">💬 카카오톡 상담</button>
+  <a href="https://open.kakao.com/o/g9RHF92i" target="_blank" rel="noopener" class="drawer-kakao drawer-link" onclick="closeDrawer()">💬 카카오톡 상담</a>
 </aside>
 
 <!-- HERO -->
@@ -730,10 +683,10 @@
     <div class="hero-btns">
       <a href="#portfolio" class="btn-primary">AX 실적 보기 →</a>
       <a href="#contact" class="btn-ghost">자문 · 강연 문의</a>
-      <button type="button" class="btn-kakao" onclick="openKakaoModal()">
+      <a href="https://open.kakao.com/o/g9RHF92i" target="_blank" rel="noopener" class="btn-kakao">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.76-.21.73-.76 2.63-.87 3.04-.14.51.19.5.4.37.17-.11 2.65-1.8 3.72-2.53.69.1 1.4.15 2.11.15 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>
         카카오톡 상담
-      </button>
+      </a>
     </div>
   </div>
   <div class="hero-right">
@@ -1199,7 +1152,7 @@
         </div>
         <div class="biz-info-row">
           <span class="biz-info-label">카톡</span>
-          <span class="biz-info-value">전화번호로 친구추가<div class="biz-info-note">010-9017-3326 추가 후 메시지</div></span>
+          <span class="biz-info-value"><a href="https://open.kakao.com/o/g9RHF92i" target="_blank" rel="noopener">한상설 AX 전문 상담방 →</a><div class="biz-info-note">버튼 한 번으로 상담방 바로 입장</div></span>
         </div>
         <div class="biz-info-row">
           <span class="biz-info-label">이메일</span>
@@ -1211,44 +1164,16 @@
         </div>
       </div>
       <div class="biz-btns">
-        <button type="button" class="biz-btn-kakao" onclick="openKakaoModal()">
+        <a href="https://open.kakao.com/o/g9RHF92i" target="_blank" rel="noopener" class="biz-btn-kakao">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.76-.21.73-.76 2.63-.87 3.04-.14.51.19.5.4.37.17-.11 2.65-1.8 3.72-2.53.69.1 1.4.15 2.11.15 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>
           카카오톡 상담하기
-        </button>
+        </a>
         <a href="mailto:antiwar11@naver.com" class="biz-btn-email">이메일</a>
         <a href="tel:01090173326" class="biz-btn-tel">전화</a>
       </div>
     </div>
   </div>
 </section>
-
-<!-- KAKAO MODAL -->
-<div class="kakao-modal" id="kakaoModal" onclick="if(event.target===this)closeKakaoModal()">
-  <div class="kakao-modal-inner">
-    <button class="kakao-modal-close" onclick="closeKakaoModal()" aria-label="닫기">×</button>
-    <h3>
-      <span class="kico">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="#381F1F"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.76-.21.73-.76 2.63-.87 3.04-.14.51.19.5.4.37.17-.11 2.65-1.8 3.72-2.53.69.1 1.4.15 2.11.15 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>
-      </span>
-      카카오톡으로 상담하기
-    </h3>
-    <p style="font-size:.88rem; color:var(--muted); margin-bottom:.5rem;">전화번호로 친구추가 후 메시지 보내주세요.</p>
-    <div class="phone-copy">
-      <strong id="kakaoPhone">010-9017-3326</strong>
-      <button type="button" class="copy-btn" id="copyBtn" onclick="copyPhone()">복사</button>
-    </div>
-    <ol>
-      <li>카카오톡 실행 → <strong>친구 추가</strong> 탭</li>
-      <li>상단 <strong>전화번호로 친구추가</strong> 선택</li>
-      <li>위 번호 붙여넣기 → <strong>한상설</strong> 선택</li>
-      <li>1:1 채팅으로 상담 내용 전송</li>
-    </ol>
-    <div class="note">
-      또는 전화번호를 스마트폰 연락처에 저장하시면 카카오톡이 자동으로 친구로 추천해 드립니다.<br>
-      빠른 답변을 원하시면 상담 내용을 요약해 보내주세요.
-    </div>
-  </div>
-</div>
 
 <!-- FOOTER -->
 <footer>
@@ -1307,43 +1232,9 @@
     a.addEventListener('click', () => setTimeout(closeDrawer, 150));
   });
 
-  // Kakao modal
-  function openKakaoModal() {
-    document.getElementById('kakaoModal').classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeKakaoModal() {
-    document.getElementById('kakaoModal').classList.remove('open');
-    document.body.style.overflow = '';
-    const btn = document.getElementById('copyBtn');
-    btn.textContent = '복사';
-    btn.classList.remove('copied');
-  }
-  function copyPhone() {
-    const phone = document.getElementById('kakaoPhone').textContent;
-    const btn = document.getElementById('copyBtn');
-    const fallback = () => {
-      const ta = document.createElement('textarea');
-      ta.value = phone; document.body.appendChild(ta);
-      ta.select(); document.execCommand('copy');
-      document.body.removeChild(ta);
-    };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(phone).catch(fallback);
-    } else { fallback(); }
-    btn.textContent = '복사됨!';
-    btn.classList.add('copied');
-    setTimeout(() => {
-      btn.textContent = '복사';
-      btn.classList.remove('copied');
-    }, 2000);
-  }
-  // ESC to close modals
+  // ESC to close drawer
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      closeKakaoModal();
-      closeDrawer();
-    }
+    if (e.key === 'Escape') closeDrawer();
   });
 </script>
 </body>
